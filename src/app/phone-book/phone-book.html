@@ -1,0 +1,28 @@
+<main class="phone-book">
+  <header>
+    <h1>Phone Book</h1>
+    <h2>Last Updated: {{ date | date: 'fullDate' }}</h2>
+  </header>
+
+  <section class="contacts">
+    <div class="contacts__title">
+      <h3>{{ contacts.length}} contacts, {{ contacts | favoriteCount}} favorites</h3>
+      <span>
+        <label for="color">Favorite Shade: {{ favoriteShade }} </label>
+        <input type="color" name="color" id="color" [value]="favoriteShade" (change)="onFavoriteShadeChange($event)"/>
+      
+      </span>
+     </div>
+
+     <div class="contacts__container">
+      @for(contact of contacts; track contact.id;) {
+        <phone-book-contact [favoriteShade]="favoriteShade" [contact]="contact"/>
+      } @empty {
+        <p>No contacts yet!</p>
+      }
+    </div>
+  </section>
+ 
+  
+</main>
+
