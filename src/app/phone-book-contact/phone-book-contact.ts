@@ -11,7 +11,7 @@ import { PhoneNumberPipe } from "../phone-number-pipe";
   styleUrl: "./phone-book-contact.css",
   imports: [ContactFavButtonComponent, NgStyle, AppCopyDirective, TitleCasePipe, PhoneNumberPipe]
 })
-export class PhoneBookContactComponent{
+export class PhoneBookContactComponent {
   @Input() favoriteShade: string = ''
   @Input() contact!: Contact
 }

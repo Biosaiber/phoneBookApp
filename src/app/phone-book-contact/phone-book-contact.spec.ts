@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { PhoneBookContact } from './phone-book-contact';
+import { PhoneBookContactComponent } from './phone-book-contact';
 
 describe('PhoneBookContact', () => {
-  let component: PhoneBookContact;
-  let fixture: ComponentFixture<PhoneBookContact>;
+  let component: PhoneBookContactComponent;
+  let fixture: ComponentFixture<PhoneBookContactComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PhoneBookContact]
+      imports: [PhoneBookContactComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(PhoneBookContact);
+    fixture = TestBed.createComponent(PhoneBookContactComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
