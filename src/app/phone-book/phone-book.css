@@ -12,7 +12,7 @@ h3 {
 }
 
 .phone-book {
-  padding: var(--spacing-xl) calc(3 * var(--spacing-xl));
+  padding: var(--spacing-sm) calc(var(--spacing-sm));
   max-height: 100vh;
   display: flex;
   flex-direction: column;

@@ -7,7 +7,8 @@ import { FavoriteCountPipe } from "../favorite-count-pipe"
 export interface Contact {
   id: string,
   name: string,
-  phoneNumber: string
+  phoneNumber: string,
+  email: string,
   favorite: boolean
 }
 @Component({
@@ -21,33 +22,38 @@ export class PhoneBookComponent {
   contacts: Contact[] = [
     {
       id: "1",
-      name: "jack Blackthorne",
+      name: "Jack Blackthorne",
       phoneNumber: "1234567890",
+      email: "blackthirne.jack@gmail.com",
       favorite: false 
 
     },
     {
       id: "2",
-      name: "cody john",
+      name: "Cody John",
       phoneNumber: "4320984726",
+      email: "codyjohn77@hotmail.com",
       favorite: false
     },
     {
       id: "3",
       name: "Jerry Spring",
       phoneNumber: "6846541234",
+      email: "jerry.spring@cloud.com",
       favorite: true
     },
     {
       id: "4",
       name: "Jack Rooney",
       phoneNumber: "8796548511",
+      email: "jack.rooney@protonmail.com",
       favorite: false
     },
     {
       id: "5",
       name: "WIll Down",
       phoneNumber: "9871115566",
+      email: "down878787@atlas.com",
       favorite: true
     }
   ]

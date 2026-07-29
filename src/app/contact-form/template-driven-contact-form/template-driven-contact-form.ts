@@ -15,6 +15,7 @@ export class TemplateDrivenContactForm {
   newContactModel: Omit<Contact, "id"> = {
     name: "",
     phoneNumber: "",
+    email: "",
     favorite: false
   }
 

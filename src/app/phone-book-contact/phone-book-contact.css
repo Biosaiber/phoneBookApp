@@ -1,6 +1,6 @@
 .contact {
   display: grid;
-  grid-template-columns: 4.5rem repeat(2, minmax(auto,10rem));
+  grid-template-columns: 4.5rem repeat(3, minmax(auto, 20rem));
   gap: var(--spacing-md);
   justify-content: center;
   align-items: start;
