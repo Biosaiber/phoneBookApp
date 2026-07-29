@@ -1,10 +1,11 @@
 import { Component, Output, EventEmitter } from '@angular/core';
 import { Contact } from '../../phone-book/phone-book';
+import { FormsModule, NgForm } from '@angular/forms';
 
 
 @Component({
   selector: 'app-template-driven-contact-form',
-  imports: [],
+  imports: [FormsModule],
   templateUrl: './template-driven-contact-form.html',
   styleUrl: './template-driven-contact-form.css',
 })

@@ -23,7 +23,7 @@ export class PhoneBookComponent {
       id: "1",
       name: "jack Blackthorne",
       phoneNumber: "1234567890",
-      favorite: false
+      favorite: false 
 
     },
     {
