@@ -19,7 +19,8 @@ export class TemplateDrivenContactForm {
     favorite: false
   }
 
-  createContact() {
+  createContact(form: NgForm) {
     this.newContact.emit(this.newContactModel);
+    form.reset();
   }
 }

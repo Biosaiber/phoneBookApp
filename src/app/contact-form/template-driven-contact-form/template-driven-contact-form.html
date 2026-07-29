@@ -1,8 +1,7 @@
-<p>template-driven-contact-form works!</p>
-<form #contactForm="ngForm">
+<form #contactForm="ngForm" (ngSubmit)="createContact(contactForm)">
     <div>
         <label for="name">Name:</label>
-        <input [(ngModel)]="newContactModel.name" type="text" id="name" name="name">
+        <input [(ngModel)]="newContactModel.name" type="text" id="name" name="name" required>
     </div>
 
     <div>
@@ -10,5 +9,10 @@
         <input [(ngModel)]="newContactModel.phoneNumber" type="text" id="phoneNumber" name="phoneNumber">
     </div>
 
+    <div>
+        <label for="email">Email:</label>
+        <input [(ngModel)]="newContactModel.email" type="email" id="email" name="email" required>
+    </div>
+    <button type="submit" [disabled]="!contactForm.valid">Add Contact</button>
 
 </form>
