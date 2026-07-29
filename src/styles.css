@@ -25,20 +25,21 @@ body {
 }
 
 form {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-sm);
-  align-items: center;
-  max-width: 20rem;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    background-color: #f2f2f2;
 }
 
 label {
   padding-bottom: calc(0.5 * var(--spacing-xs));
+  line-height: 1.6rem;
 }
 input[type='text'],
 input[type='email'] {
   height: 2rem;
   display: block;
+  width: 100%;
 }
 
 input[type='checkbox'],
@@ -60,6 +61,7 @@ button[type='submit'] {
   background-color: #3ab8f9;
   border-radius: var(--border-radius);
   border: none;
+  margin-top: 8px;
 }
 
 button[type='submit']:hover:not([disabled]) {

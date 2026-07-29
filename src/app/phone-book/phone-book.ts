@@ -2,6 +2,7 @@ import { DatePipe } from "@angular/common";
 import { Component } from "@angular/core";
 import { PhoneBookContactComponent } from "../phone-book-contact/phone-book-contact";
 import { FavoriteCountPipe } from "../favorite-count-pipe"
+import { TemplateDrivenContactForm } from "../contact-form/template-driven-contact-form/template-driven-contact-form";
 
 
 export interface Contact {
@@ -14,7 +15,7 @@ export interface Contact {
 @Component({
   selector: "phone-book",
   templateUrl: "./phone-book.html",
-  imports: [DatePipe, PhoneBookContactComponent, FavoriteCountPipe],
+  imports: [DatePipe, PhoneBookContactComponent, FavoriteCountPipe, TemplateDrivenContactForm],
   styleUrl: "./phone-book.css"
 })
 export class PhoneBookComponent {
@@ -25,7 +26,7 @@ export class PhoneBookComponent {
       name: "Jack Blackthorne",
       phoneNumber: "1234567890",
       email: "blackthirne.jack@gmail.com",
-      favorite: false 
+      favorite: false
 
     },
     {
@@ -64,5 +65,14 @@ export class PhoneBookComponent {
     // handle `favoriteShade` change
     const target = $event.target as HTMLInputElement
     this.favoriteShade = target.value
+  }
+
+  addContact(contact: Omit<Contact, "id">) {
+    const newContact: Contact = {
+      id: crypto.randomUUID(),
+      ...contact
+    };
+
+    this.contacts.push(newContact);
   }
 }
