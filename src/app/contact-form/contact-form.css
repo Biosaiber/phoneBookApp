@@ -1,0 +1,10 @@
+.paper {
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius);
+  background-color: #929f9e;
+  margin-bottom: 16px;
+}
+
+fieldset {
+  margin-bottom: var(--spacing-sm);
+}

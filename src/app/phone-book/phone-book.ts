@@ -2,7 +2,7 @@ import { DatePipe } from "@angular/common";
 import { Component } from "@angular/core";
 import { PhoneBookContactComponent } from "../phone-book-contact/phone-book-contact";
 import { FavoriteCountPipe } from "../favorite-count-pipe"
-import { TemplateDrivenContactForm } from "../contact-form/template-driven-contact-form/template-driven-contact-form";
+import { ContactForm } from "../contact-form/contact-form";
 
 
 export interface Contact {
@@ -15,7 +15,7 @@ export interface Contact {
 @Component({
   selector: "phone-book",
   templateUrl: "./phone-book.html",
-  imports: [DatePipe, PhoneBookContactComponent, FavoriteCountPipe, TemplateDrivenContactForm],
+  imports: [DatePipe, PhoneBookContactComponent, FavoriteCountPipe, ContactForm],
   styleUrl: "./phone-book.css"
 })
 export class PhoneBookComponent {

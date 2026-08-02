@@ -1,0 +1,19 @@
+
+<div class="paper">
+    <fieldset>
+        <legend>Select from type:</legend>
+        <span>
+            <input type="radio" name="template" id="template" value="template" [(ngModel)]="formType">
+            <label for="template">Template</label>
+        </span>
+        <span>
+            <input type="radio" name="reactive" id="reactive" value="reactive" [(ngModel)]="formType">
+            <label for="reactive">Reactive</label>
+        </span>
+    </fieldset>
+    @if(formType === "reactive") {
+        <app-reactive-contact-form></app-reactive-contact-form>
+    } @else {
+        <app-template-driven-contact-form (newContact)="forwardNewContact($event)"></app-template-driven-contact-form>
+    }
+</div>
