@@ -1,0 +1,21 @@
+div {
+  align-self: stretch;
+}
+
+input[type=text], input[type=email] {
+  width: 100%;
+}
+
+button {
+  width: 100%;
+}
+
+form {
+  margin: 0 auto;
+}
+
+span {
+  display: inline-block;
+  margin-top: calc(0.5 * var(--spacing-xs));
+  color: red;
+}

@@ -1,22 +1,24 @@
 <form #contactForm="ngForm" (ngSubmit)="createContact(contactForm)">
     <div>
         <label for="name">Name:</label>
-        <input [(ngModel)]="newContactModel.name" type="text" id="name" name="name" #name="ngModel" required minlength="2">
+        <input [(ngModel)]="newContactModel.name" type="text" id="name" name="name" #name="ngModel" required
+            minlength="2">
         @if (name.touched && name.errors?.['required']) {
-            <span>Required!</span>
+        <span>Required!</span>
         }
     </div>
 
     <div>
         <label for="phoneNumber">Phone number:</label>
-        <input [(ngModel)]="newContactModel.phoneNumber" type="text" id="phoneNumber" name="phoneNumber" #phoneNumber="ngModel" required pattern="^\d{10}$">
+        <input [(ngModel)]="newContactModel.phoneNumber" type="text" id="phoneNumber" name="phoneNumber"
+            #phoneNumber="ngModel" required pattern="^\d{10}$">
         @if (phoneNumber.touched) {
-            @if (phoneNumber.errors?.['required']) {
-                <span>Required!</span>
-            }
-            @if (phoneNumber.errors?.['pattern']) {
-                <span>10 digit phone number required! (no dashes)</span>
-            }
+        @if (phoneNumber.errors?.['required']) {
+        <span>Required!</span>
+        }
+        @if (phoneNumber.errors?.['pattern']) {
+        <span>10 digit phone number required! (no dashes)</span>
+        }
         }
     </div>
 
@@ -24,6 +26,12 @@
         <label for="email">Email:</label>
         <input [(ngModel)]="newContactModel.email" type="email" id="email" name="email" required>
     </div>
+
+    <div>
+        <label for="favorite">Add to favorites:</label>
+        <input type="checkbox" id="favorite" name="favorite" [(ngModel)]="newContactModel.favorite" />
+    </div>
+
     <button type="submit" [disabled]="!contactForm.valid">Add Contact</button>
 
 </form>

@@ -12,7 +12,7 @@
         </span>
     </fieldset>
     @if(formType === "reactive") {
-        <app-reactive-contact-form></app-reactive-contact-form>
+        <app-reactive-contact-form (newContact)="forwardNewContact($event)"></app-reactive-contact-form>
     } @else {
         <app-template-driven-contact-form (newContact)="forwardNewContact($event)"></app-template-driven-contact-form>
     }
